@@ -110,7 +110,7 @@ iframe {
   display: block;
 }
 
-@media (max-width: 720px) {
+@media (max-width: 735px) {
   .burger {
     display: block;
   }
@@ -168,3 +168,20 @@ iframe {
 body {
   background-color: #fcfbf7;
 }
+@font-face {
+    font-family: 'Bodoni';
+    src: url('../fonts/BodoniModa-VariableFont_opsz,wght.ttf');
+    font-weight: 600 700;
+}
+@font-face {
+  font-family: idk;
+  src: url('../fonts/Manrope-VariableFont_wght.ttf');
+}
+
+h2{
+  font-family: idk;
+}
+p{
+  font-family: 'Bodoni' ;
+}
+

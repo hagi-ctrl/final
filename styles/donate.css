@@ -232,6 +232,9 @@ button:hover {
   .amount-options {
     gap: 8px;
   }
+  .unable p{
+    font-size: 13px;
+  }
 
   .amount-options label {
     min-width: 65px;
@@ -256,6 +259,7 @@ button:hover {
   .frequency {
     gap: 5px;
   }
+  
 
   .frequency label {
     min-width: 70px;
