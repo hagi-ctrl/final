@@ -1,5 +1,5 @@
 .cards1 {
-  height: auto;
+  height: 100%;
   width: 49%;
   border-radius: 8px;
   display: flex;
@@ -10,6 +10,7 @@
 
 .cards1 img {
   width: 100%;
+  object-fit: cover;
 }
 
 .holder1 {
