@@ -28,13 +28,14 @@ h2{
   padding: 12px;
   gap: 15px;
   flex-wrap: wrap;
+  
 }
 
 .card {
   max-width: auto;
   max-height: auto;
   width: 49%;
-  height: 700px;
+  height: 900px;
   justify-content: center;
   align-items: center;
   display: flex;
@@ -100,7 +101,7 @@ h2{
   display: flex;
   align-items: center;
   overflow: hidden;
-  height: 700px;
+  height: 900px;
   border-radius: 15px;
 }
 
@@ -356,15 +357,18 @@ h2{
   flex-direction: row;
   justify-content: space-evenly;
   flex-wrap: wrap;
+  gap: 15px ;
+  padding: 15px;
 }
 
 .cards1 {
   height: auto;
-  min-height: 600px;
+  
   max-width: 470px;
   border-radius: 8px;
   display: block;
   overflow: hidden;
+ 
 }
 
 .cards1 img {
@@ -373,7 +377,7 @@ h2{
 
 .text1 {
   width: 100%;
-  padding: 30px;
+  padding: 20px;
   background-color: rgb(252, 252, 164);
   height: auto;
   margin-top: -5px;
@@ -447,6 +451,27 @@ h2{
 .gap {
   width: 100%;
   height: 150px;
+}
+.pic,.text {
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+.pic:hover,.text:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 12px 24px rgba(0, 0, 0, 0.18);
+}
+.cards1 {
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+.cards1:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 12px 24px rgba(0, 0, 0, 0.18);
+}
+body {
+  animation: fadeIn 0.6s ease both;
+}
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(10px); }
+  to   { opacity: 1; transform: translateY(0); }
 }
 
 @media (max-width: 1050px) {
@@ -718,7 +743,7 @@ h2{
   }
 
   .number h2 {
-    font-size: 10px;
+    font-size: 30px;
   }
 
   .kk h2 {
@@ -726,7 +751,7 @@ h2{
   }
 
   .number p {
-    font-size: 15px;
+    font-size: 30px;
   }
 
   .end h2 {
