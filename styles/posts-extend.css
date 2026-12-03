@@ -1,0 +1,74 @@
+.parent{
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+}
+.holder{
+    width: 750px;
+    display: flex;
+    flex-direction: column;
+    gap: 10px   ;
+    padding: 5px;
+}
+.hero p{
+    font-size: 15px;
+    line-height: 100%;
+   
+}
+.hero{
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    width: 100%;
+}
+.hero h2{
+    font-size: 40px;
+    max-width: 900px;
+    line-height: 100%;
+}
+.foot{
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    padding-top: 20px;
+
+}
+.foot h2{
+    font-size: 30px;
+    line-height: 100%;
+}
+.foot p{
+    font-size: 16px;
+    line-height: 99%;
+}
+
+@font-face {
+  font-family: idk;
+  src: url('../fonts/Manrope-VariableFont_wght.ttf');
+}
+p{
+  font-family: idk !important ;
+}
+a{
+    text-decoration: none;
+    color: black;
+    font-size: 14px;
+}
+
+.buttons button{
+    width: auto;
+    display: inline-block;
+    padding: 3px 10px;
+    border: 1px solid black;
+    border-radius: 20px;
+}
+button:hover{
+    background-color: black;
+    color: white;
+}
+button:hover a{
+    color: white;
+}

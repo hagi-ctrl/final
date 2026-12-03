@@ -14,7 +14,7 @@ body {
   display: flex;
   align-items: center;
   justify-content: space-between;
-  padding: 10px 15px;
+  padding: 20px 15px;
   background: #d0e0d5;
   backdrop-filter: blur(10px);
   border-bottom: 1px solid #c0e8a5;
@@ -41,10 +41,11 @@ body {
   display: flex;
   align-items: center;
   gap: 28px;
+  font-size: 18px;
 }
 .links a {
   color: #3b4160;
-  font-weight: 600;
+  font-weight: 700;
   text-decoration: none;
 }
 .links a:hover,
@@ -225,7 +226,7 @@ body {
   src: url('../fonts/Manrope-VariableFont_wght.ttf');
 }
 
-h2{
+h2,h1,h3,h4,h5,h6{
   font-family: idk;
 }
 p{
