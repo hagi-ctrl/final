@@ -2,7 +2,7 @@
     width: 100%;
     display: flex;
     justify-content: center;
-    align-items: center;
+    
 
 }
 .holder{
@@ -64,6 +64,7 @@ a{
     padding: 3px 10px;
     border: 1px solid black;
     border-radius: 20px;
+    background-color: #fefa8f;
 }
 button:hover{
     background-color: black;
@@ -71,4 +72,239 @@ button:hover{
 }
 button:hover a{
     color: white;
+}
+.buttons{
+    padding: 10px;
+}
+.socials   {
+    
+    padding: 15px 0;
+    border-bottom: 1px solid rgba(0, 0, 0, 0.329);
+    border-top: 1px solid rgba(0, 0, 0, 0.336);
+}
+.socials a{
+    display: flex;
+    flex-direction: row;
+    gap: 40px   ;
+}
+.bi {
+    font-size: 18px;
+}
+.bi:hover{
+    color: rgb(179, 179, 228);
+}
+.comments{
+    display: flex;
+    flex-direction: row;
+    gap: 15px   ;
+}
+.comments-box{
+    height: 150px;
+    display: flex;
+    align-items: end;
+    font-size: 15px;
+    padding: 15px 0;
+    font-size: 18px;
+    border-bottom: 1px solid black;
+   
+}
+.writer input{
+    width: 100%;
+    height: 60px;
+    background-color: #fff8b7;
+    padding: 10px;
+    border: 1px solid black;
+    border-radius: 10px;
+    font-weight: bold;
+    color: black;
+    
+}
+.writer{
+    padding-bottom: 200px;
+}
+
+.move  {
+    width: 100%;
+    height: 200px;
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    padding: 15px;
+}
+.move a{
+    font-size: 17px;
+}
+
+@media (max-width: 768px) {
+    .hero h2 {
+        font-size: 32px;
+    }
+    
+    .foot h2 {
+        font-size: 26px;
+    }
+    
+    .move {
+        height: auto;
+        padding: 30px 15px;
+        flex-wrap: wrap;
+        gap: 15px;
+    }
+    
+    .move a {
+        font-size: 15px;
+    }
+    
+    .socials a {
+        gap: 30px;
+    }
+}
+
+@media (max-width: 480px) {
+    .holder {
+        width: 100%;
+        padding: 10px;
+    }
+    
+    .hero h2 {
+        font-size: 26px;
+    }
+    
+    .hero p {
+        font-size: 14px;
+    }
+    
+    .foot h2 {
+        font-size: 22px;
+    }
+    
+    .foot p {
+        font-size: 15px;
+    }
+    
+    .move {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 10px;
+        padding: 20px 15px;
+    }
+    
+    .move a {
+        font-size: 14px;
+    }
+    
+    .buttons {
+        display: flex;
+        flex-direction: column;
+        gap: 10px;
+        align-items: flex-start;
+    }
+    
+    .buttons button {
+        width: 100%;
+        text-align: center;
+    }
+    
+    .socials a {
+        gap: 25px;
+    }
+    
+    .comments {
+        flex-direction: column;
+        gap: 5px;
+    }
+    
+    .writer {
+        padding-bottom: 100px;
+    }
+    
+    .writer input {
+        height: 50px;
+    }
+}
+
+
+@media (max-width: 360px) {
+    .hero h2 {
+        font-size: 22px;
+    }
+    
+    .hero p {
+        font-size: 13px;
+    }
+    
+    .foot h2 {
+        font-size: 20px;
+    }
+    
+    .foot p {
+        font-size: 14px;
+    }
+    
+    .socials a {
+        gap: 20px;
+    }
+    
+    .bi {
+        font-size: 16px;
+    }
+    
+    .comments-box {
+        height: 120px;
+        font-size: 16px;
+    }
+}
+
+
+@media (max-width: 300px) {
+    .holder {
+        padding: 5px;
+    }
+    
+    .hero h2 {
+        font-size: 20px;
+    }
+    
+    .hero p {
+        font-size: 12px;
+    }
+    
+    .foot h2 {
+        font-size: 18px;
+    }
+    
+    .foot p {
+        font-size: 13px;
+    }
+    
+    .move a {
+        font-size: 13px;
+    }
+    
+    .socials a {
+        gap: 15px;
+    }
+    
+    .bi {
+        font-size: 14px;
+    }
+    
+    .comments-box {
+        height: 100px;
+        font-size: 14px;
+    }
+    
+    .writer {
+        padding-bottom: 80px;
+    }
+    
+    .writer input {
+        height: 45px;
+        font-size: 13px;
+    }
+    
+    .buttons button {
+        padding: 5px 8px;
+        font-size: 13px;
+    }
 }

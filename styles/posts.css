@@ -23,6 +23,7 @@
     width: 50%;
    
     overflow: hidden;
+    height: 400px;
 
 }
 img {
@@ -94,4 +95,192 @@ button:hover{
     align-items: end;
     padding:  15px 0;
     
+}
+.gapp{
+    width: 100%;
+    height: 150px;
+}
+
+@media (max-width: 768px) {
+    .holder {
+        width: 100%;
+        padding: 0 15px;
+    }
+    
+    .card {
+        flex-direction: column;
+    }
+    
+    .picture, .text {
+        width: 100%;
+        height: auto;
+    }
+    
+    .picture {
+        height: 300px;
+    }
+    
+    .picture img {
+        border-radius: 10px 10px 0 0;
+    }
+    
+    .text {
+        border-radius: 0 0 10px 10px;
+        min-height: 350px;
+    }
+    
+    .direction {
+        gap: 20px;
+        flex-wrap: wrap;
+        height: auto;
+        padding: 20px 0;
+    }
+}
+
+
+@media (max-width: 480px) {
+    .holder {
+        padding: 0 10px;
+        gap: 15px;
+    }
+    
+    .picture {
+        height: 250px;
+    }
+    
+    .text {
+        padding: 20px;
+        min-height: 300px;
+    }
+    
+    .text h2 {
+        font-size: 22px;
+    }
+    
+    .text p {
+        font-size: 14px;
+    }
+    
+    .Admin {
+        font-size: 12px;
+    }
+    
+    .direction {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 10px;
+        padding: 15px 0;
+    }
+    
+    .direction a {
+        font-size: 14px;
+    }
+    
+    .button {
+        padding: 10px 0 8px;
+    }
+    
+    button {
+        width: 110px;
+        height: 28px;
+        font-size: 13px;
+    }
+    
+    .undertext {
+        gap: 15px;
+    }
+    
+    .undertext p {
+        font-size: 13px;
+    }
+    
+    .gapp {
+        height: 100px;
+    }
+}
+
+
+@media (max-width: 360px) {
+    .holder {
+        padding: 0 8px;
+    }
+    
+    .picture {
+        height: 200px;
+    }
+    
+    .text {
+        padding: 15px;
+        min-height: 280px;
+    }
+    
+    .text h2 {
+        font-size: 19px;
+    }
+    
+    .text p {
+        font-size: 13px;
+    }
+    
+    button {
+        width: 100px;
+        height: 26px;
+        font-size: 12px;
+    }
+    
+    .undertext {
+        flex-direction: column;
+        gap: 5px;
+    }
+    
+    .gapp {
+        height: 80px;
+    }
+}
+
+
+@media (max-width: 300px) {
+    .holder {
+        padding: 0 5px;
+        gap: 10px;
+    }
+    
+    .picture {
+        height: 180px;
+    }
+    
+    .text {
+        padding: 12px;
+        min-height: 250px;
+    }
+    
+    .text h2 {
+        font-size: 17px;
+    }
+    
+    .text p {
+        font-size: 12px;
+    }
+    
+    .Admin {
+        font-size: 11px;
+    }
+    
+    .direction a {
+        font-size: 13px;
+    }
+    
+    button {
+        width: 90px;
+        height: 24px;
+        font-size: 11px;
+    }
+    
+    .undertext p {
+        font-size: 12px;
+    }
+    
+    .gapp {
+        height: 60px;
+    }
 }
