@@ -80,6 +80,13 @@ a {
   font-size: 90px;
   text-align: center;
 }
+.cards1 {
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+.cards1:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 12px 24px rgba(0, 0, 0, 0.18);
+}
 
 @media (max-width: 900px) {
   .text1 h2 {
