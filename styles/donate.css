@@ -167,6 +167,18 @@ button:hover {
 .socials i{
   font-size: 18px;
 }
+input,label{
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+input:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 12px 24px rgba(0, 0, 0, 0.18);
+}
+label:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 12px 24px rgba(0, 0, 0, 0.18);
+}
+
 
 
 @media (max-width: 768px) {

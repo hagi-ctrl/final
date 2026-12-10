@@ -302,6 +302,39 @@
     display: block;
     border-radius: 10px;
 }
+.photo,.text1{
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+.photo:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 12px 24px rgba(0, 0, 0, 0.18);
+}
+.text1:hover {
+      transform: translateY(-5px);
+  box-shadow: 0 12px 24px rgba(0, 0, 0, 0.18);
+}
+.picture {
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+.picture:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 12px 24px rgba(0, 0, 0, 0.18);
+}
+.approach{
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+.approach:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 12px 24px rgba(0, 0, 0, 0.18);
+}
+.card{
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+.card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 12px 24px rgba(0, 0, 0, 0.18);
+}
+
 
 @media (max-width: 1100px) {
     .text h1 {

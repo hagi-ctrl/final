@@ -245,6 +245,43 @@ button {
   border: none;
   align-self: flex-end;
 }
+.photo,.card{
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+.card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 12px 24px rgba(0, 0, 0, 0.18);
+}
+
+.photo:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 12px 24px rgba(0, 0, 0, 0.18);
+}
+.idk,.card2{
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+.idk:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 12px 24px rgba(0, 0, 0, 0.18);
+}
+.card2:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 12px 24px rgba(0, 0, 0, 0.18);
+}
+.forms1:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 12px 24px rgba(0, 0, 0, 0.18);
+}
+.forms1{
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+.sparking {
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+.sparking:hover{
+  transform: translateY(-5px);
+  box-shadow: 0 12px 24px rgba(0, 0, 0, 0.18);
+}
 
 @media (max-width: 1100px) {
   .sparking h2 {
